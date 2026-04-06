@@ -1,0 +1,5 @@
+1. West region has highest sales.
+2. Technology category is most profitable.
+3. Some products are generating losses.
+4. Discounts negatively impact profit.
+5. Sales show growth over time.
